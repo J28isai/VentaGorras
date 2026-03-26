@@ -36,29 +36,31 @@
         <GroupBox Header="Cliente" Grid.Column="0">
             <StackPanel>
                 <Label Content="ID Cliente"/>
-                <TextBox x:Name="txtIdCliente"/>
+                <TextBox x:Name="txtIdCliente" Text="{Binding Formid}"/>
 
                 <Label Content="Nombre"/>
-                <TextBox x:Name="txtNombreCliente"/>
+                <TextBox x:Name="txtNombreCliente" Text="{Binding FormNombre}"/>
 
                 <WrapPanel HorizontalAlignment="Center" Margin="0,10,0,0">
-                    <Button x:Name="btnAgregar" Content="Agregar"/>
-                    <Button x:Name="btnActualizar" Content="Actualizar"/>
-                    <Button x:Name="btnEliminar" Content="Eliminar"/>
+                    <Button x:Name="btnAgregar" Content="Agregar"  Command="{Binding AgregarCommand}"/>
+                    <Button x:Name="btnActualizar" Content="Actualizar"  Command="{Binding AgregarCommand}"/>
+                    <Button x:Name="btnEliminar" Content="Eliminar"  Command="{Binding BorrarCommand}"/>
                 </WrapPanel>
 
-                <Button x:Name="btnLimpiar" Content="Limpiar" Width="120" HorizontalAlignment="Center"/>
+                <Button x:Name="btnLimpiar" Content="Limpiar" Width="120" HorizontalAlignment="Center" Command="{Binding ExportExcelCommand}"/>
             </StackPanel>
         </GroupBox>
 
         <GroupBox Header="Listado" Grid.Column="1">
             <DataGrid x:Name="dgClientes"
+                      ItemsSource="{Binding Clientes}"
                       AutoGenerateColumns="False"
                       CanUserAddRows="False"
-                      Margin="5">
+                      Margin="5"
+                      SelectedItem="{Binding Seleccionado}">
                 <DataGrid.Columns>
                     <DataGridTextColumn Header="ID Cliente" Binding="{Binding IdCliente}" Width="*"/>
-                    <DataGridTextColumn Header="Nombre" Binding="{Binding Nombre}" Width="2*"/>
+                    <DataGridTextColumn Header="Nombre" Binding="{Binding NombreCli}" Width="2*"/>
                 </DataGrid.Columns>
             </DataGrid>
         </GroupBox>

@@ -7,12 +7,15 @@ public class Compra
     public string NombreCpr { get; set; } = string.Empty;
     public int Cantidad { get; set; }
 
-    public Compra(int Icpr, string decpr, string Ncpr, int cant)
+    public double Cost { get; set; }
+    
+    public Compra(int Icpr, string decpr, string Ncpr, int cant, double cost)
     {
         IdCompra = Icpr;
         Descripcion = decpr;        
         NombreCpr = Ncpr;
         Cantidad = cant;
+        Cost = cost;
         
     }
 }

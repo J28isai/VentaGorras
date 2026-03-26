@@ -79,7 +79,7 @@
                 <Grid Margin="5">
                     <DataGrid AutoGenerateColumns="False" IsReadOnly="True">
                         <DataGrid.Columns>
-                            <DataGridTextColumn Header="Código" Width="*"/>
+                            <DataGridTextColumn Header="Código de compra" Width="*"/>
                             <DataGridTextColumn Header="Nombre" Width="*"/>
                             <DataGridTextColumn Header="Categoría" Width="*"/>
                             <DataGridTextColumn Header="Cantidad" Width="*"/>
