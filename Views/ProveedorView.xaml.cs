@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace VentaGorras.Views
+namespace UniversityMenuApp.Views
 {
     /// <summary>
     /// Lógica de interacción para ProveedorView.xaml

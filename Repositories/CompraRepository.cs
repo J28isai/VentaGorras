@@ -11,9 +11,9 @@ namespace VentaGorras.Repositories
     {
         private readonly List<Compra> _compras = new()
         {
-            new Compra(1, "Compra de gorras negras", "Compra A", 20,812),
-            new Compra(2, "Compra de gorras rojas", "Compra B", 15,1615),
-            new Compra(3, "Compra de gorras azules", "Compra C", 10,150)
+            new Compra(1,1,1, "Compra de gorras negras", 20,812),
+            new Compra(2, 2, 2, "Compra de gorras rojas",  15, 1615),
+            new Compra(3, 3, 3, "Compra de gorras azules", 10, 150)
         };
 
         public List<Compra> GetCompras()

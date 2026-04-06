@@ -18,18 +18,7 @@ namespace VentaGorras.Models
         public double PrecioV { get; set; }
         public int IdProveedor { get; set; }
 
-        public Inventario(int idCompra, int idProducto, string marca, string tipo, string color, int cantidad, double cost, double precioV, int idProveedor)
-        {
-            IdCompra = idCompra;
-            IdProducto = idProducto;
-            Marca = marca;
-            Tipo = tipo;
-            Color = color;
-            Cantidad = cantidad;
-            Cost = cost;
-            PrecioV = precioV;
-            IdProveedor = idProveedor;
-        }
+     
 
     }
 }

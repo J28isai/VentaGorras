@@ -18,6 +18,8 @@ public partial class ComprasViewModel : ObservableObject
         LoadClientes();
     }
     [ObservableProperty]public int formid;
+    [ObservableProperty] public int formidpr;
+    [ObservableProperty] public int formidpv;
     [ObservableProperty]private string desc = "";
     [ObservableProperty]public string nombre;
     [ObservableProperty]private int cant;
@@ -29,7 +31,7 @@ public partial class ComprasViewModel : ObservableObject
     [RelayCommand]
     public void Agregar()
     {
-        Compra nuevo = new Compra(formid, desc,nombre,cant,cost);
+        Compra nuevo = new Compra(formid,formidpr,formidpv, desc,cant,cost);
 
         comprasrepo.addcompra(nuevo);
         Compras.Add(nuevo);
@@ -84,7 +86,6 @@ public partial class ComprasViewModel : ObservableObject
         {
             ws.Cell(row, 1).Value = x.IdCompra;
             ws.Cell(row, 2).Value = x.Descripcion;
-            ws.Cell(row, 3).Value = x.NombreCpr;
             ws.Cell(row, 4).Value = x.Cost;
             ws.Cell(row, 5).Value = x.Cantidad;
             row++;

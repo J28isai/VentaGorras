@@ -8,6 +8,7 @@
         xmlns:controls="clr-namespace:UniversityMenuApp.Controls"
         mc:Ignorable="d"
         Title="Menú funcional" Height="650" Width="1100"
+         WindowState="Maximized"
         WindowStartupLocation="CenterScreen">
 
     <Window.Resources>
@@ -29,15 +30,20 @@
         <DataTemplate DataType="{x:Type vm:VentasViewModel}">
             <views:VentasView/>
         </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ProveedorViewModel}">
+            <views:ProveedorView/>
+        </DataTemplate>
+
     </Window.Resources>
 
     <Grid Background="#F4F5F7">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="52.558"/>
+            <ColumnDefinition Width="197.442"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
 
-        <Border Grid.Column="0" Background="#EDEDED" Padding="10">
+        <Border Grid.Column="0" Background="#EDEDED" Padding="10" Grid.ColumnSpan="2">
             <DockPanel>
                 <TextBlock DockPanel.Dock="Top" Text="MENÚ" FontSize="18" FontWeight="SemiBold" Margin="10,8,10,16"/>
                 <ItemsControl ItemsSource="{Binding MenuOptions}">
@@ -57,7 +63,7 @@
             </DockPanel>
         </Border>
 
-        <Border Grid.Column="1" Margin="12" Background="White" CornerRadius="12">
+        <Border Grid.Column="2" Margin="12,12,12,12" Background="White" CornerRadius="12">
             <ContentControl Content="{Binding CurrentViewModel}" Margin="10"/>
         </Border>
     </Grid>

@@ -4,14 +4,15 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using UniversityMenuApp.Models;
+using VentaGorras.Models;
 
 namespace VentaGorras.Repositories
 {
     public interface IProveedorRepository
     {
-        List<Producto> GetAllProducts();
+        List<Proveedor> GetProveedors();
 
-        public void AddProducto(Producto producto);
-        public void RemoveProducto(Producto producto);
+        public void AddProve(Proveedor proveedor);
+        public void RemoveProve(Proveedor proveedor);
     }
 }

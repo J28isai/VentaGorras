@@ -38,6 +38,9 @@ public partial class MainViewModel : ObservableObject
             "Inventario" => new InventarioViewModel(),
             "Producto" => new ProductoViewModel(),
             "Ventas" => new VentasViewModel(),
+            "Proveedor" => new ProveedorViewModel(),
+
+
             _ => new InicioViewModel()
         };
     }

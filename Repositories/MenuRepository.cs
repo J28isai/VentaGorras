@@ -13,6 +13,7 @@ public class MenuRepository : IMenuRepository
             new() { Title = "Compras", Route = "Compras" },
             new() { Title = "Inventario", Route = "Inventario" },
             new() { Title = "Producto", Route = "Producto" },
+            new() { Title = "Proveedor", Route = "Proveedor" },
             new() { Title = "Ventas", Route = "Ventas" }
         };
     }
